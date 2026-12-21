@@ -1,6 +1,6 @@
 ## Hi, I'm Hyunjun Jang
 
-I'm a graduate researcher in artificial intelligence at Yonsei University. I study how AI assistants can help people make better decisions and remember what matters over time.
+I study how AI assistants can help people make better decisions and remember what matters over time.
 
 ### Research questions
 
